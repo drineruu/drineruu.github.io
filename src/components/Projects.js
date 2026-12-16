@@ -1,8 +1,7 @@
 import React from 'react';
 import { ExternalLink, Github, Play, Sparkles } from 'lucide-react';
-
-// Served from /public so CRA's SVGR doesn't choke on undraw namespace tags
-const projectImg = file => `${process.env.PUBLIC_URL}/images/projects/${file}`;
+import { Basket, Exploded, Loupe, Riffle } from '@lucasmarkes/hairline/react';
+import MiniProjects from './MiniProjects';
 
 const Projects = () => {
   const projects = [
@@ -12,7 +11,8 @@ const Projects = () => {
       description:
         'A web application that allows users to upload and process documents. Built with modern web technologies for optimal performance.',
       technologies: ['Laravel', 'MySQL', 'phpMyAdmin'],
-      image: projectImg('undraw_ai-document-analysis_1sq9.svg'),
+      Figure: Loupe,
+      figureLabel: 'A magnifying glass examining a document',
       demoUrl: 'https://github.com/drineruu/driner-document-processing',
       githubUrl: 'https://github.com/drineruu/driner-document-processing',
     },
@@ -22,7 +22,9 @@ const Projects = () => {
       description:
         'University of Baguio Medical Clinic Telemedicine System. Is a comprehensive telemedicine system with record management, appointment scheduling, notifications, and video call functionalities',
       technologies: ['Vue.js', 'Laravel', 'MySQL', 'WebRTC'],
-      image: projectImg('undraw_medicine_hqqg.svg'),
+      Figure: Riffle,
+      figureLabel:
+        'A tray of cards representing patient records. Use arrow keys to browse the cards.',
       demoUrl: 'https://github.com/drineruu/ub-telecare',
       githubUrl: 'https://github.com/drineruu/ub-telecare',
     },
@@ -32,7 +34,8 @@ const Projects = () => {
       description:
         'A simple e-commerce system for managing succulent products inventory and order management',
       technologies: ['Laravel', 'MySQL', 'phpMyAdmin'],
-      image: projectImg('undraw_plants_md5c.svg'),
+      Figure: Basket,
+      figureLabel: 'A shopping basket representing product orders',
       demoUrl: 'https://github.com/drineruu/saoms',
       githubUrl: 'https://github.com/drineruu/saoms',
     },
@@ -47,7 +50,9 @@ const Projects = () => {
         'Google Sheets',
         'Google Calendar',
       ],
-      image: projectImg('undraw_calendar_8r6s.svg'),
+      Figure: Exploded,
+      figureLabel:
+        'A layered application window representing an automated booking workflow',
     },
   ];
 
@@ -72,12 +77,12 @@ const Projects = () => {
               key={project.id}
               className={`card group hover:scale-105 transition-all duration-300 ${cardWidth}`}
             >
-              {/* Temporary sample snapshot */}
-              <div className='h-48 bg-surface-800/80 rounded-t-lg flex items-center justify-center overflow-hidden border-b border-surface-600 p-6'>
-                <img
-                  src={project.image}
-                  alt={`${project.title} preview`}
-                  className='max-h-full max-w-full object-contain'
+              <div className='project-figure-panel h-56 rounded-t-lg flex items-center justify-center overflow-hidden border-b border-surface-600'>
+                <project.Figure
+                  className='w-full max-w-[17.5rem]'
+                  theme='dark'
+                  intensity={0.55}
+                  label={project.figureLabel}
                 />
               </div>
 
@@ -135,6 +140,8 @@ const Projects = () => {
             </div>
           ))}
 
+          <MiniProjects className={cardWidth} />
+
           {/* Coming soon / in the works */}
           <div
             className={`${cardWidth} rounded-lg border border-dashed border-primary-500/40 bg-gradient-to-br from-surface-800/40 to-primary-950/40 p-6 flex flex-col items-center justify-center text-center min-h-[28rem] hover:border-primary-400/60 transition-colors duration-300`}
@@ -150,7 +157,7 @@ const Projects = () => {
             </h3>
             <p className='text-gray-400 text-sm leading-relaxed max-w-xs'>
               New builds, automations, and experiments are on the desk. Check
-              back soon — or peek at what&apos;s already shipping on GitHub.
+              back soon!
             </p>
             <div className='mt-6 flex flex-wrap justify-center gap-2'>
               {['Ideas', 'Drafts', 'Shipping soon'].map(tag => (
