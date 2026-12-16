@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkdriner_portfolio=self.webpackChunkdriner_portfolio||[]).push([[444],{63:(e,l,t)=>{t.r(l),t.d(l,{default:()=>o});t(43);var r=t(858),s=t(579);const a={Basket:r.zW,Exploded:r.Uo,Loupe:r.uO,Riffle:r.b8},o=e=>{let{name:l,label:t}=e;const r=a[l];return(0,s.jsx)(r,{className:"w-full",theme:"dark",intensity:.55,label:t})}}}]);
+//# sourceMappingURL=444.08daab17.chunk.js.map
