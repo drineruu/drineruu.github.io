@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.72e4e80b.css",
-    "main.js": "/static/js/main.d2b8a264.js",
+    "main.css": "/static/css/main.58494165.css",
+    "main.js": "/static/js/main.03b23f23.js",
     "static/js/444.e799a8d8.chunk.js": "/static/js/444.e799a8d8.chunk.js",
     "static/js/453.6fd6f76a.chunk.js": "/static/js/453.6fd6f76a.chunk.js",
     "static/js/858.378e4fc4.chunk.js": "/static/js/858.378e4fc4.chunk.js",
@@ -38,14 +38,14 @@
     "static/media/p5135-400.webp": "/static/media/p5135-400.a20fe9361a2963a0270d.webp",
     "index.html": "/index.html",
     "static/media/hanken-grotesk-cyrillic-ext-wght-normal.woff2": "/static/media/hanken-grotesk-cyrillic-ext-wght-normal.eb09f11cc54fc7acedd4.woff2",
-    "main.72e4e80b.css.map": "/static/css/main.72e4e80b.css.map",
-    "main.d2b8a264.js.map": "/static/js/main.d2b8a264.js.map",
+    "main.58494165.css.map": "/static/css/main.58494165.css.map",
+    "main.03b23f23.js.map": "/static/js/main.03b23f23.js.map",
     "444.e799a8d8.chunk.js.map": "/static/js/444.e799a8d8.chunk.js.map",
     "453.6fd6f76a.chunk.js.map": "/static/js/453.6fd6f76a.chunk.js.map",
     "858.378e4fc4.chunk.js.map": "/static/js/858.378e4fc4.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.72e4e80b.css",
-    "static/js/main.d2b8a264.js"
+    "static/css/main.58494165.css",
+    "static/js/main.03b23f23.js"
   ]
 }
