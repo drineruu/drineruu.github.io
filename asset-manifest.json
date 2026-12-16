@@ -1,15 +1,17 @@
 {
   "files": {
-    "main.css": "/static/css/main.5b89e9f0.css",
-    "main.js": "/static/js/main.812dcad0.js",
-    "static/js/444.08daab17.chunk.js": "/static/js/444.08daab17.chunk.js",
+    "main.css": "/static/css/main.72e4e80b.css",
+    "main.js": "/static/js/main.d2b8a264.js",
+    "static/js/444.e799a8d8.chunk.js": "/static/js/444.e799a8d8.chunk.js",
     "static/js/453.6fd6f76a.chunk.js": "/static/js/453.6fd6f76a.chunk.js",
-    "static/js/858.436e8d08.chunk.js": "/static/js/858.436e8d08.chunk.js",
+    "static/js/858.378e4fc4.chunk.js": "/static/js/858.378e4fc4.chunk.js",
     "static/media/about-960.webp": "/static/media/about-960.d4074346ca9c1de4f4c3.webp",
+    "static/media/portrait-comic-864.webp": "/static/media/portrait-comic-864.ebb0e353fb93ffc2295a.webp",
     "static/media/p1797-720.webp": "/static/media/p1797-720.b0e79d6d4e5aab456ca1.webp",
     "static/media/p0608-720.webp": "/static/media/p0608-720.b933b08a03875f9e311c.webp",
     "static/media/p5645-720.webp": "/static/media/p5645-720.b10b1a1d1c0528ee4c52.webp",
     "static/media/portrait-900.webp": "/static/media/portrait-900.a604adf8a0ef79bc42b9.webp",
+    "static/media/portrait-comic-600.webp": "/static/media/portrait-comic-600.388d464f7da778c124ee.webp",
     "static/media/p8575-720.webp": "/static/media/p8575-720.d21347b1f5a81e9003f9.webp",
     "static/media/p9612-720.webp": "/static/media/p9612-720.a88b60cfc286d38a19f1.webp",
     "static/media/archivo-latin-wdth-normal.woff2": "/static/media/archivo-latin-wdth-normal.bb1dad4de4bf8ae0cf6f.woff2",
@@ -30,19 +32,20 @@
     "static/media/hanken-grotesk-latin-ext-wght-normal.woff2": "/static/media/hanken-grotesk-latin-ext-wght-normal.d7cf532eeb1eedcfcd05.woff2",
     "static/media/p5135-720.webp": "/static/media/p5135-720.612217708b0019c516fd.webp",
     "static/media/p5125-400.webp": "/static/media/p5125-400.1282dec0fba1d56c8de1.webp",
+    "static/media/portrait-pixelated-864.webp": "/static/media/portrait-pixelated-864.1c83d75bc0e80710c266.webp",
     "static/media/hanken-grotesk-vietnamese-wght-normal.woff2": "/static/media/hanken-grotesk-vietnamese-wght-normal.4089b41ca3faca48a408.woff2",
     "static/media/art-400.webp": "/static/media/art-400.9662903bcd7da93fdbfa.webp",
     "static/media/p5135-400.webp": "/static/media/p5135-400.a20fe9361a2963a0270d.webp",
     "index.html": "/index.html",
     "static/media/hanken-grotesk-cyrillic-ext-wght-normal.woff2": "/static/media/hanken-grotesk-cyrillic-ext-wght-normal.eb09f11cc54fc7acedd4.woff2",
-    "main.5b89e9f0.css.map": "/static/css/main.5b89e9f0.css.map",
-    "main.812dcad0.js.map": "/static/js/main.812dcad0.js.map",
-    "444.08daab17.chunk.js.map": "/static/js/444.08daab17.chunk.js.map",
+    "main.72e4e80b.css.map": "/static/css/main.72e4e80b.css.map",
+    "main.d2b8a264.js.map": "/static/js/main.d2b8a264.js.map",
+    "444.e799a8d8.chunk.js.map": "/static/js/444.e799a8d8.chunk.js.map",
     "453.6fd6f76a.chunk.js.map": "/static/js/453.6fd6f76a.chunk.js.map",
-    "858.436e8d08.chunk.js.map": "/static/js/858.436e8d08.chunk.js.map"
+    "858.378e4fc4.chunk.js.map": "/static/js/858.378e4fc4.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.5b89e9f0.css",
-    "static/js/main.812dcad0.js"
+    "static/css/main.72e4e80b.css",
+    "static/js/main.d2b8a264.js"
   ]
 }
